@@ -1,0 +1,9 @@
+Placement Rules
+
+Attendance Requirements - Minimum 85% attendance is mandatory. - Medical
+leave requires valid documentation.
+
+Project Requirements - Complete one major capstone project. - Submit
+source code, report, and presentation. - Maintain code in Git. - Pass
+final project evaluation. - Participate in mock interviews and resume
+review.

@@ -1,0 +1,5 @@
+.env
+Course/
+dense_db/
+graph.pkl
+tfidf_retrieval.pkl

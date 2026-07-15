@@ -1,0 +1,39 @@
+{
+  "departments": [
+    {
+      "name": "AI & ML",
+      "trainer": "Dr. Ananya Rao",
+      "courses": [
+        "Machine Learning",
+        "Deep Learning"
+      ],
+      "contact": {
+        "email": "aiml@example.com",
+        "phone": "+91-9876543210"
+      }
+    },
+    {
+      "name": "Data Science",
+      "trainer": "Rahul Mehta",
+      "courses": [
+        "Data Science"
+      ],
+      "contact": {
+        "email": "datascience@example.com",
+        "phone": "+91-9876501234"
+      }
+    },
+    {
+      "name": "Software Development",
+      "trainer": "Priya Sharma",
+      "courses": [
+        "Python Programming",
+        "Web Development"
+      ],
+      "contact": {
+        "email": "software@example.com",
+        "phone": "+91-9876511111"
+      }
+    }
+  ]
+}
